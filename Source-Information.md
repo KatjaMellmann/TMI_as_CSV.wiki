@@ -1,12 +1,10 @@
-# Source Information
-
-## Original Source
+### Original Source
 
 The original publication the present csv file refers to is:
 
 > Stith Thompson: Motif-Index of Folk-Literature. A Classification of Narrative Elements in Folktales, Ballads, Myths, Fables, Mediaeval Romances, Exempla, Fabliaux, Jest-Books, and Local Legends. Revised and enlarged ed. 6 vls. Bloomington, IN: Indiana University Press 1955-1958.
 
-## Digital Text
+### Digital Text
 
 
 The digital text used for the csv file was downloaded from the online learning project:
@@ -29,7 +27,7 @@ I have no information about whether the digitization was based on the CD-ROM edi
 
 A different digital version is currently being established at [Wikisource](https://en.wikisource.org/wiki/Motif-Index_of_Folk-Literature). As it will also include the cross-references (omitted in the above mentioned versions), future endeavors may prefer to use that one.
 
-## CSV file
+### CSV file
 
 In building the present csv file, I have slightly edited the text. Specifically, I have
 
@@ -52,7 +50,3 @@ It may be cited as:
 
 > Katja Mellmann: Thompson's Motif-Index as CSV File. Open Science Framework (OSF), 2020. DOI: 10.17605/OSF.IO/XEB67.
 
-
-________________________________________________
-
-Katja Mellmann, http://orcid.org/0000-0002-0610-9280
