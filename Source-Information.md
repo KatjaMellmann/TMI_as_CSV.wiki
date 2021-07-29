@@ -1,6 +1,6 @@
 ### Original Source
 
-The original publication the present csv file refers to is:
+The original publication the csv file refers to is:
 
 > Stith Thompson: Motif-Index of Folk-Literature. A Classification of Narrative Elements in Folktales, Ballads, Myths, Fables, Mediaeval Romances, Exempla, Fabliaux, Jest-Books, and Local Legends. Revised and enlarged ed. 6 vls. Bloomington, IN: Indiana University Press 1955-1958.
 
