@@ -40,9 +40,9 @@ Furthermore, I created two additional code fields/columns:
   * one in which Thompson's alpha-numeric codes are extended by "0"s as to be sortable in correct order in a "text" field definition;
   * another one indicating the equivalents in the first edition (including the "Additions and Corrections" in V 439-448).
 
-![screenshot 1](https://mfr.de-1.osf.io/export?url=https://osf.io/g8kzq/?direct%26mode=render%26action=download%26public_file=True&initialWidth=848&childId=mfrIframe&parentTitle=OSF+%7C+TMI_screenshot_01.jpg&parentUrl=https://osf.io/g8kzq/&format=2400x2400.jpeg)
+![screenshot 1](https://github.com/KatjaMellmann/TMIasCSV/blob/screenshots/screenshots/TMI_screenshot_01.jpg)
 
-![screenshot 2](https://mfr.de-1.osf.io/export?url=https://osf.io/k7d89/?direct%26mode=render%26action=download%26public_file=True&initialWidth=848&childId=mfrIframe&parentTitle=OSF+%7C+TMI_screenshot_02.jpg&parentUrl=https://osf.io/k7d89/&format=2400x2400.jpeg)
+![screenshot 2](https://github.com/KatjaMellmann/TMIasCSV/blob/screenshots/screenshots/TMI_screenshot_02.jpg)
 
 The csv file is encoded as UTF-8 and deploys comma (,) as field separator and quotation marks (") as field surrounding.
 
