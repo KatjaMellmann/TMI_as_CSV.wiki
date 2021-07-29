@@ -1,3 +1,7 @@
+# Thompson's Motif-Index (TMI) as csv file
+
+The csv file is encoded as UTF-8 and deploys comma (,) as field separator and quotation marks (") as field surrounding.
+
 The main purpose of the csv file is to generate a reference table within a relational database (of folklore or different kinds of datasets). 
 It is not especially useful as a means to search for particular motifs. For that purpose, one might rather use the [MOMFER - Meerten online motif finder](http://www.momfer.ml); cf.
 
