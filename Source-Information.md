@@ -25,7 +25,7 @@ I have no information about whether the digitization was based on the CD-ROM edi
 
 > Stith Thompson: Motif-Index of Folk-Literature. A Classification of Narrative Elements in Folktales, Ballads, Myths, Fables, Mediaeval Romances, Exempla, Fabliaux, Jestbooks, and Local Legends. CD-ROM. Bloomington, IN: Indiana University Press 1993. (Cf. Allen Smith: JAL Guide to Software, Courseware and CD-ROM. [Stith Thompson’s Motif-Index of Folk Literature. / Directory of Library Automation Sofware, & Services.] In: Journal of Academic Librarianship 20 (1994), no. 4, 255-256.)
 
-A different digital version is currently being established at [Wikisource](https://en.wikisource.org/wiki/Motif-Index_of_Folk-Literature). As it will also include the cross-references (omitted in the above mentioned versions), future endeavors may prefer to use that one.
+A different digital version was begun at [Wikisource](https://en.wikisource.org/wiki/Motif-Index_of_Folk-Literature). As it also includes the cross-references (omitted in the above mentioned versions), future endeavors may prefer to use that one in case work on it will be continued.
 
 ### CSV file
 
