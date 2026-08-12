@@ -2,16 +2,16 @@
 
 The original publication the csv file refers to is:
 
-> Stith Thompson: Motif-Index of Folk-Literature. A Classification of Narrative Elements in Folktales, Ballads, Myths, Fables, Mediaeval Romances, Exempla, Fabliaux, Jest-Books, and Local Legends. Revised and enlarged ed. 6 vls. Bloomington, IN: Indiana University Press 1955-1958.
+> Stith Thompson: Motif-Index of Folk-Literature. A Classification of Narrative Elements in Folktales, Ballads, Myths, Fables, Mediaeval Romances, Exempla, Fabliaux, Jest-Books, and Local Legends. Revised and enlarged ed. 6 vols. Bloomington, IN: Indiana University Press 1955-1958.
 
 ### Digital Text
 
 
-The digital text used for the csv file was downloaded from the online learning project:
+The digital text used for the csv file was downloaded from the (now removed) online learning project:
 
 > "Unpacking World Folk-literature: Thompson's Motif Index, ATU's Tale Type Index, Propp's Functions and Lévi-Strauss's Structural Analysis for folk tales found around the world",  https://sites.ualberta.ca/~urban/Projects/English/Motif_Index.htm. Curated and compiled from several sources by Shawn Urban, University of Alberta
 
-It is an edited version of the text presented in the internet project:
+It was an edited version of the text presented in the internet project:
 
 > "Фольклор и постфольклор: структура, типология, семиотика" [Folklore and post-folklore: structure, typology, semiotics], www.ruthenia.ru/folklore, http://www.ruthenia.ru/folklore/thompson/. Moderator: Никита Петров [Nikita Petrov], Institute for History and Philology & Centre for Typological and Semiotic Folklore Studies, Russian State University for the Humanities, Moscow
 
@@ -32,7 +32,7 @@ A different digital version is currently being established at [Wikisource](https
 In building the present csv file, I have slightly edited the text. Specifically, I have
 
   * restored some special characters, and sporadically corrected errors where I came across them;
-  * integrated the "Additions and Corrections" indicated at the end of vls. V & VI of the printed edition;
+  * integrated the "Additions and Corrections" indicated at the end of vols. V & VI of the printed edition;
   * added footnotes of the printed edition (search string "[Note:").
 
 Furthermore, I created two additional code fields/columns:
