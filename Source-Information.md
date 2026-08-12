@@ -50,3 +50,8 @@ It may be cited as:
 
 > Katja Mellmann: Thompson's Motif-Index as CSV File. Open Science Framework (OSF), 2020. DOI: 10.17605/OSF.IO/XEB67.
 
+### Acknowledgements
+
+I thank [Jan Jokisch](https://github.com/jjokisch) for eliminating remaining cross-references, which in version 1.2 still figured as putative motif entries.
+This and many other corrections were done in the context of the project "Forager Folklore Database (FFDB)" (2022-2026, conducted by Katja Mellmann, Max Planck Institute for Empirical Aesthetics, Frankfurt am Main), funded by the German Research Foundation (Deutsche Forschungsgemeinschaft, DFG), project no. 463393271.
+
